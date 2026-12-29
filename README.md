@@ -17,3 +17,8 @@ This is my first demo project
 - Delete Book Records
 - Search Books
 
+## Branching Strategy
+
+- main: Stable code
+- feature-login:Login Functionality
+- feature-books: Book management functionality
